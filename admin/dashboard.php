@@ -68,7 +68,7 @@ $designs = $stmt->fetchAll(PDO::FETCH_ASSOC);
                                 </td>
                                 <td><?php echo htmlspecialchars($design['title']); ?></td>
                                 <td><?php echo htmlspecialchars($design['category']); ?></td>
-                                <td>$<?php echo number_format($design['price'], 2); ?></td>
+                                <td>Rs. <?php echo number_format($design['price'], 2); ?></td>
                                 <td>
                                     <a href="edit_design.php?id=<?php echo $design['id']; ?>" 
                                        class="btn btn-sm btn-warning">Edit</a>

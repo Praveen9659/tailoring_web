@@ -809,7 +809,7 @@ $designs = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <section class="hero" id="home">
         <div class="container">
             <div class="hero-content">
-                <h1>Kiruthika Women's Tailoring & Embroidery</h1>
+                <h1>Kiruthika Women's Tailoring, Embroiding & Aari Work</h1>
                 <p>Transform your fabric dreams into reality with our premium tailoring and embroidery services. Perfect fits, intricate designs, and timeless elegance.</p>
                 <div>
                     <a href="#contact" class="btn">Book Consultation</a>
@@ -919,7 +919,7 @@ $designs = $stmt->fetchAll(PDO::FETCH_ASSOC);
                                 <h3><?php echo htmlspecialchars($design['title']); ?></h3>
                                 <p><?php echo htmlspecialchars($design['category'] ?: 'Beautiful Design'); ?></p>
                                 <?php if ($design['price']): ?>
-                                    <p><strong>$<?php echo number_format($design['price'], 2); ?></strong></p>
+                                    <p><strong>Rs. <?php echo number_format($design['price'], 2); ?></strong></p>
                                 <?php endif; ?>
                             </div>
                         </div>
@@ -971,7 +971,8 @@ $designs = $stmt->fetchAll(PDO::FETCH_ASSOC);
                     </div>
                 </div>
                 <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1583496661160-fb5886a13d77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="About Kiruthika">
+                    <img src="about.png" alt="About Kiruthika">
+
                 </div>
             </div>
         </div>
